@@ -5,13 +5,6 @@
 
 ---
 
-![screenshot](./Screenshot_20250804-233902.png)
-
-## 📌 As Seen On YouTube
-
-📺 **Watch Full Tutorial Video*https� [Click Here to Watch](https://youtu.be/5ltlO8my82w?si=U4kXMLjA4TTVQqYY)
-
----
 
 ## 🧠 What This Tool Does
 
@@ -109,11 +102,6 @@ python3 PN_TRACKER.py
 
 ## ⭐ Support This Project
 
-If you find this project helpful, please ⭐ it on GitHub, share the YouTube tutorial, and contribute improvements!
-
+If you find this project helpful, please ⭐ it on GitHub
 ---
-
-## 🙌 Credits
-
-Created with ❤️ by [ACW360](https://github.com/ACW360)
 
